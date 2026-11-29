@@ -1,0 +1,8 @@
+{
+  "_petunjuk": "Satu-satunya tempat persetujuan konten agama. Isi reviewedBy (nama peninjau) dan reviewedAt (tanggal tinjauan, format YYYY-MM-DD) hanya setelah peninjau yang kompeten benar-benar menyetujui paketnya. Paket yang kedua kolomnya terisi akan ikut build produksi; yang kosong tetap tersembunyi di produksi. Lihat docs/CONTENT_REVIEW.md.",
+  "bundles": {
+    "panduan-dasar": { "reviewedBy": null, "reviewedAt": null },
+    "ibadah": { "reviewedBy": null, "reviewedAt": null },
+    "ustadz": { "reviewedBy": null, "reviewedAt": null }
+  }
+}
